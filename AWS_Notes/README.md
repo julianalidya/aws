@@ -2,11 +2,7 @@
 
 National Quemoy University | Computer Science and Information Engineering
 
-Juliana Lidya (林小蓮) | 111210552
-
-September–December 2026
-
-These notes summarize the weekly AWS class and practical exercises, including commands, key concepts, troubleshooting and relevant screenshots from later practice. The schedule follows the Tuesday meetings starting on 8 September 2026.
+資工四 林小蓮 111210552
 
 ## Weekly notes
 
